@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Job Match</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <h1>Job Match</h1>
+    <p>Enter your skills and see which jobs fit you, and what to learn next.</p>
+  </header>
+
+  <main>
+    <form method="get" class="search">
+      <input type="text" name="skills" value="{{ skills }}"
+             placeholder="Your skills, separated by commas: python, html, css" required>
+      <input type="text" name="city" value="{{ city }}" placeholder="City (optional)">
+      <label><input type="checkbox" name="remote_only" value="yes" {% if remote_only %}checked{% endif %}> Remote only</label>
+      <button type="submit">Find jobs</button>
+    </form>
+
+    {% if results is none %}
+      <p class="empty">Searching {{ total_jobs }} jobs.</p>
+    {% elif not results %}
+      <p class="empty">No jobs match these skills. Try adding more skills or removing the city.</p>
+    {% else %}
+      {% if learn %}
+      <section class="learn">
+        <h2>Learn these next</h2>
+        <p>
+          {% for skill, count in learn %}
+            <span class="tag missing">{{ skill }} ({{ count }} jobs)</span>
+          {% endfor %}
+        </p>
+      </section>
+      {% endif %}
+
+      <p class="count">{{ results|length }} matching jobs</p>
+
+      {% for r in results %}
+      <article class="card">
+        <span class="score">{{ r.score }}%</span>
+        <h2>{{ r.job.title }}</h2>
+        <p class="meta">{{ r.job.company }} · {{ r.job.location }}{% if r.job.remote %} · Remote OK{% endif %}</p>
+        <p>
+          {% for s in r.have %}<span class="tag have">{{ s }}</span>{% endfor %}
+          {% for s in r.missing %}<span class="tag missing">{{ s }}</span>{% endfor %}
+        </p>
+      </article>
+      {% endfor %}
+    {% endif %}
+  </main>
+</body>
+</html>

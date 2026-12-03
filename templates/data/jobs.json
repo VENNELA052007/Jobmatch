@@ -1,0 +1,297 @@
+[
+  {
+    "title": "Backend Engineer Intern (Python)",
+    "company": "Nimbus Labs",
+    "location": "Bangalore",
+    "remote": false,
+    "skills": [
+      "python",
+      "fastapi",
+      "sql",
+      "rest api",
+      "git"
+    ]
+  },
+  {
+    "title": "AI Engineer Intern - LLM Agents",
+    "company": "Quillwork AI",
+    "location": "Gurgaon",
+    "remote": true,
+    "skills": [
+      "python",
+      "llm",
+      "prompt engineering",
+      "rag",
+      "embeddings"
+    ]
+  },
+  {
+    "title": "Search Engineer - Semantic Search",
+    "company": "Findly",
+    "location": "Bangalore",
+    "remote": false,
+    "skills": [
+      "python",
+      "embeddings",
+      "semantic search",
+      "vector database",
+      "sql"
+    ]
+  },
+  {
+    "title": "Machine Learning Intern - Recommendations",
+    "company": "Cartwheel",
+    "location": "Hyderabad",
+    "remote": false,
+    "skills": [
+      "python",
+      "machine learning",
+      "pandas",
+      "scikit-learn",
+      "sql"
+    ]
+  },
+  {
+    "title": "Frontend Developer Intern",
+    "company": "Pixelpond",
+    "location": "Pune",
+    "remote": true,
+    "skills": [
+      "javascript",
+      "react",
+      "html",
+      "css",
+      "typescript"
+    ]
+  },
+  {
+    "title": "Full Stack Developer",
+    "company": "Ledgerline",
+    "location": "Mumbai",
+    "remote": false,
+    "skills": [
+      "javascript",
+      "react",
+      "python",
+      "django",
+      "sql"
+    ]
+  },
+  {
+    "title": "Data Engineer Intern",
+    "company": "Streamforge",
+    "location": "Bangalore",
+    "remote": false,
+    "skills": [
+      "python",
+      "sql",
+      "spark",
+      "airflow",
+      "kafka"
+    ]
+  },
+  {
+    "title": "DevOps Engineer",
+    "company": "Rackwise",
+    "location": "Chennai",
+    "remote": false,
+    "skills": [
+      "docker",
+      "kubernetes",
+      "aws",
+      "linux",
+      "ci/cd"
+    ]
+  },
+  {
+    "title": "Android Developer Intern",
+    "company": "Tapnest",
+    "location": "Hyderabad",
+    "remote": false,
+    "skills": [
+      "java",
+      "git"
+    ]
+  },
+  {
+    "title": "NLP Engineer",
+    "company": "Lingowave",
+    "location": "Gurgaon",
+    "remote": true,
+    "skills": [
+      "python",
+      "nlp",
+      "pytorch",
+      "deep learning",
+      "llm"
+    ]
+  },
+  {
+    "title": "Software Engineer Intern - Job Matching",
+    "company": "Hirepath",
+    "location": "Gurgaon",
+    "remote": false,
+    "skills": [
+      "python",
+      "embeddings",
+      "sql",
+      "rest api",
+      "llm"
+    ]
+  },
+  {
+    "title": "QA Automation Intern",
+    "company": "Checkmate Systems",
+    "location": "Noida",
+    "remote": false,
+    "skills": [
+      "python",
+      "testing",
+      "git",
+      "ci/cd"
+    ]
+  },
+  {
+    "title": "Java Backend Developer",
+    "company": "Corebank Tech",
+    "location": "Pune",
+    "remote": false,
+    "skills": [
+      "java",
+      "sql",
+      "rest api",
+      "kafka"
+    ]
+  },
+  {
+    "title": "Generative AI Developer",
+    "company": "Promptly",
+    "location": "Bangalore",
+    "remote": true,
+    "skills": [
+      "python",
+      "llm",
+      "rag",
+      "vector database",
+      "fastapi"
+    ]
+  },
+  {
+    "title": "Cloud Engineer Intern",
+    "company": "Skyrail",
+    "location": "Hyderabad",
+    "remote": false,
+    "skills": [
+      "aws",
+      "gcp",
+      "linux",
+      "docker"
+    ]
+  },
+  {
+    "title": "Data Analyst Intern",
+    "company": "Metricly",
+    "location": "Delhi",
+    "remote": true,
+    "skills": [
+      "sql",
+      "pandas",
+      "python"
+    ]
+  },
+  {
+    "title": "Backend Engineer - Recommendations Platform",
+    "company": "Shoplane",
+    "location": "Bangalore",
+    "remote": false,
+    "skills": [
+      "python",
+      "redis",
+      "sql",
+      "machine learning",
+      "rest api"
+    ]
+  },
+  {
+    "title": "LLM Evaluation Intern",
+    "company": "Truthset",
+    "location": "Gurgaon",
+    "remote": true,
+    "skills": [
+      "python",
+      "llm",
+      "prompt engineering",
+      "testing"
+    ]
+  },
+  {
+    "title": "React Native Developer",
+    "company": "Movo",
+    "location": "Chennai",
+    "remote": true,
+    "skills": [
+      "javascript",
+      "react",
+      "typescript"
+    ]
+  },
+  {
+    "title": "Computer Vision Intern",
+    "company": "Opticore",
+    "location": "Pune",
+    "remote": false,
+    "skills": [
+      "python",
+      "deep learning",
+      "pytorch",
+      "numpy"
+    ]
+  },
+  {
+    "title": "Platform Engineer - APIs",
+    "company": "Gatewise",
+    "location": "Bangalore",
+    "remote": false,
+    "skills": [
+      "python",
+      "docker",
+      "kubernetes",
+      "rest api",
+      "redis"
+    ]
+  },
+  {
+    "title": "Conversational AI Intern",
+    "company": "Chatterbox",
+    "location": "Bangalore",
+    "remote": true,
+    "skills": [
+      "python",
+      "llm",
+      "nlp",
+      "rest api"
+    ]
+  },
+  {
+    "title": "Database Engineer Intern",
+    "company": "Tablestack",
+    "location": "Noida",
+    "remote": false,
+    "skills": [
+      "sql",
+      "linux",
+      "python"
+    ]
+  },
+  {
+    "title": "Web Developer Intern",
+    "company": "Brightsite",
+    "location": "Delhi",
+    "remote": true,
+    "skills": [
+      "html",
+      "css",
+      "javascript"
+    ]
+  }
+]
