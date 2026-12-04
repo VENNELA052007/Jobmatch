@@ -3,6 +3,7 @@ const otherNames = {
   mysql: "sql", postgresql: "sql", sqlite: "sql", ml: "machine learning",
   github: "git", llms: "llm", sklearn: "scikit-learn"
 };
+const jobsUrl = new URL("jobs.json", document.currentScript.src);
 
 function cleanSkills(text) {
   return new Set(text.split(",").map(part => {
@@ -12,7 +13,7 @@ function cleanSkills(text) {
 }
 
 async function loadJobs() {
-  const response = await fetch("jobs.json");
+  const response = await fetch(jobsUrl);
   if (!response.ok) throw new Error("Could not load jobs");
   return response.json();
 }

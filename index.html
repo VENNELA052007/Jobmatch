@@ -2,12 +2,26 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="refresh" content="0; url=docs/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="canonical" href="docs/">
   <title>Job Match</title>
+  <link rel="stylesheet" href="docs/style.css">
 </head>
 <body>
-  <p>Opening Job Match... <a href="docs/">Open the app</a>.</p>
+  <header>
+    <h1>Job Match</h1>
+    <p>Enter your skills and see which jobs fit you, and what to learn next.</p>
+  </header>
+  <main>
+    <form id="search" class="search">
+      <input id="skills" type="text" placeholder="Your skills, separated by commas: python, html, css" required>
+      <input id="city" type="text" placeholder="City (optional)">
+      <label><input id="remote-only" type="checkbox"> Remote only</label>
+      <button type="submit">Find jobs</button>
+    </form>
+    <section id="learn" class="learn" hidden></section>
+    <p id="count" class="count" hidden></p>
+    <div id="results"></div>
+  </main>
+  <script src="docs/app.js"></script>
 </body>
 </html>
